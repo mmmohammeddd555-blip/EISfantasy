@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Build your school fantasy football squad and compete with your classmates.">
+<title>RIVALS // School Fantasy League</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="bg-grid"></div><header class="topbar"><a class="brand" href="#"><span class="brand-mark">R</span><span>Fantasy<span class="brand-sub">EASTLANDS INTERNATIONAL SCHOOL</span></span></a>
+<nav><a href="#dashboard">Dashboard</a><a href="#players">Player Market</a><a href="#fixtures">Fixtures</a><a href="#leaderboard">Leaderboard</a></nav>
+<div class="top-actions"><button id="musicBtn" class="icon-btn" title="Toggle background music">♫ <span>Music off</span></button><button id="loginBtn" class="btn btn-ghost">Log in</button><button id="signupBtn" class="btn btn-primary">Join league</button><div id="userChip" class="user-chip hidden"></div></div></header>
+<main>
+<section class="hero" id="dashboard"><div class="hero-copy"><div class="eyebrow"><i></i> SEASON 01 · ETHICAL LEAGUE</div><h1><br><em>YOUR SQUAD.</em><br>YOUR LEGACY.</h1><p>Build your ultimate XI, make smart transfers and climb the school leaderboard. Every match matters.</p><div class="hero-actions"><button class="btn btn-primary" id="heroJoin">Build your squad <b>↗</b></button><a class="text-link" href="#how">How it works <span>→</span></a></div><div class="hero-stats"><div><strong id="playerCount">—</strong><small>PLAYERS</small></div><div><strong id="fixtureCount">—</strong><small>FIXTURES</small></div><div><strong id="managerCount">—</strong><small>MANAGERS</small></div></div></div>
+<div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hero-ball">⚽</div><div class="hero-tag tag-top">MATCHDAY <b>01</b></div><div class="hero-tag tag-bottom">NO EASY WINS <b>↗</b></div><div class="hero-glow"></div></div></section>
+<section class="section" id="how"><div class="section-head"><div><div class="eyebrow">THE GAME PLAN</div><h2>HOW TO <em>PLAY</em></h2></div><span class="section-note">FOOTBALL KNOWLEDGE WINS GAMES.</span></div><div class="how-grid">
+<article class="how-card"><span class="step">01</span><div class="how-icon">♙</div><h3>Build your squad</h3><p>Pick 15 players within a 100-credit budget. Choose your starting XI and set your captain.</p></article>
+<article class="how-card"><span class="step">02</span><div class="how-icon">⇄</div><h3>Make your moves</h3><p>Study player form, positions and upcoming fixtures before changing your lineup.</p></article>
+<article class="how-card"><span class="step">03</span><div class="how-icon">♛</div><h3>Earn points</h3><p>Players earn points from real school match stats. Your captain earns double points.</p></article>
+</div></section>
+<section class="section" id="players"><div class="section-head"><div><div class="eyebrow">SCOUTING NETWORK</div><h2>PLAYER <em>MARKET</em></h2></div><div class="market-controls"><input id="playerSearch" placeholder="Search players..." aria-label="Search players"><select id="positionFilter"><option value="">All positions</option><option>GK</option><option>DEF</option><option>MID</option><option>FWD</option></select></div></div><div id="playerGrid" class="player-grid"><div class="loading">Loading player cards...</div></div></section>
+<section class="section split-section" id="fixtures"><div><div class="section-head"><div><div class="eyebrow">UP NEXT</div><h2>THE <em>FIXTURES</em></h2></div></div><div id="fixtureList" class="fixture-list"><div class="loading">Loading fixtures...</div></div></div>
+<div id="leaderboard"><div class="section-head"><div><div class="eyebrow">TOP MANAGERS</div><h2>LEAGUE <em>TABLE</em></h2></div></div><div id="leaderList" class="leader-list"><div class="loading">Loading leaderboard...</div></div></div></section>
+<section class="section squad-section" id="myteam"><div class="section-head"><div><div class="eyebrow">YOUR CLUB HOUSE</div><h2>MY <em>SQUAD</em></h2></div><button id="editSquadBtn" class="btn btn-primary">Manage squad ↗</button></div><div id="squadPanel" class="squad-panel"><p>Log in to build and manage your fantasy squad.</p></div></section>
+</main>
+<footer><div class="brand"><span class="brand-mark">EIS</span><span>Fantasy<span class="brand-sub">SCHOOL LEAGUE</span></span></div><p>Built for the love of the game. Play fair. Respect everyone.</p><span>© 2026 EASTLANDS INTERNATIONAL SCHOOL ETHICAL LEAGUE</span></footer>
+<div id="modal" class="modal hidden"><div class="modal-backdrop"></div><div class="modal-box"><button class="close-modal" aria-label="Close">×</button><div id="modalContent"></div></div></div>
+<div id="toast" class="toast"></div><script src="app.js" defer></script></body></html>
